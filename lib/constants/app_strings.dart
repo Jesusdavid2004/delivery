@@ -1,0 +1,56 @@
+/// Centraliza TODOS los textos. Los widgets no tienen textos "quemados".
+class AppStrings {
+  AppStrings._();
+
+  static const String appName          = 'Foodgo';
+  static const String appTagline       = 'Order your favourite food!';
+  static const String searchHint       = 'Search';
+  static const String categoryAll      = 'All';
+  static const String categoryCombos   = 'Combos';
+  static const String categorySliders  = 'Sliders';
+  static const String categoryClassic  = 'Classic';
+  static const String spicy            = 'Spicy';
+  static const String mild             = 'Mild';
+  static const String hot              = 'Hot';
+  static const String portion          = 'Portion';
+  static const String orderNow         = 'ORDER NOW';
+  static const String description      = 'Description';
+  static const String minsSuffix       = ' mins';
+  static const String customizeTitle   = 'Customize Your Burger';
+  static const String customizeSubtitle = 'to Your Tastes, Ultimate Experience';
+  static const String toppings         = 'Toppings';
+  static const String sideOptions      = 'Side options';
+  static const String totalLabel       = 'Total';
+  static const String orderSummary     = 'Order summary';
+  static const String orderLabel       = 'Order';
+  static const String taxesLabel       = 'Taxes';
+  static const String deliveryFeesLabel = 'Delivery fees';
+  static const String totalColon       = 'Total:';
+  static const String estimatedDelivery = 'Estimated delivery time';
+  static const String deliveryTime     = '15 - 30mins';
+  static const String paymentMethods   = 'Payment methods';
+  static const String creditCard       = 'Credit card';
+  static const String debitCard        = 'Debit card';
+  static const String payNow           = 'Pay Now';
+  static const String saveCard         = 'Save card details for future payments';
+  static const String totalPrice       = 'Total price';
+  static const String successTitle     = 'Success !';
+  static const String successMessage   = 'Your payment was successful.\nA receipt for this purchase has\nbeen sent to your email.';
+  static const String goBack           = 'Go Back';
+  static const String nameLabel        = 'Name';
+  static const String emailLabel       = 'Email';
+  static const String deliveryAddress  = 'Delivery address';
+  static const String passwordLabel    = 'Password';
+  static const String paymentDetails   = 'Payment Details';
+  static const String orderHistory     = 'Order history';
+  static const String editProfile      = 'Edit Profile';
+  static const String logOut           = 'Log out';
+  static const String customerSupport  = 'Customer Support';
+  static const String typeHere         = 'Type here...';
+  static const String botGreeting      = 'Hi, how can I help you?';
+  static const String botReply         = "Ok, please let me check!\n\nIt'll get 25 minutes to arrive to your address.";
+  static const String navHome          = 'Home';
+  static const String navOrders        = 'My Orders';
+  static const String navSupport       = 'Support';
+  static const String navFavorites     = 'Favorites';
+}
